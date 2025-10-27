@@ -1,0 +1,40 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.15/MicrosoftTeams.schema.json",
+    "version": "1.1.3",
+    "manifestVersion": "1.15",
+    "id": "ac615e7c-93ed-44cb-9af6-3ee0e4d00d23",
+    "packageName": "com.teamschef.bot",
+    "name": {
+        "short": "TeamsChef_Kube",
+        "full": "Teams Developer Chef"
+    },
+    "developer": {
+        "name": "TeamsChef",
+        "mpnId": "",
+        "websiteUrl": "https://microsoft.com",
+        "privacyUrl": "https://privacy.microsoft.com/privacystatement",
+        "termsOfUseUrl": "https://www.microsoft.com/legal/terms-of-use"
+    },
+    "description": {
+        "short": "Sample bot that thinks it's a Chef to help you cook Teams apps",
+        "full": "Sample bot that thinks it's a Chef to help you cook Teams apps"
+    },
+    "icons": {
+        "outline": "outline.png",
+        "color": "color.png"
+    },
+    "accentColor": "#FFFFFF",
+    "bots": [
+        {
+            "botId": "7ae56570-9b37-4341-9ed7-2baafebcab24",
+            "scopes": ["personal", "team", "groupChat"],
+            "isNotificationOnly": false,
+            "supportsCalling": false,
+            "supportsVideo": false,
+            "supportsFiles": false
+        }
+    ],
+    "validDomains": [
+        "e921a6cbd761.ngrok-free.app"
+    ]
+}
